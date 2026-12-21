@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10091d">
+  <meta name="description" content="Portail officiel XILIOS CD : téléchargement, actualités et communauté.">
+  <title>XILIOS CD — Portail officiel</title>
+  <style>
+    :root{color-scheme:dark;--bg:#090611;--panel:#171022;--purple:#a56bff;--purple2:#6735c7;--text:#f7f1ff;--muted:#c0b3d0;--line:#39264e}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#42206c 0,transparent 42%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+    .nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px;border-bottom:1px solid #ffffff16}
+    .brand{font-weight:950;letter-spacing:2px;font-size:1.2rem}.brand span{color:var(--purple)}
+    .links{display:flex;gap:22px;color:var(--muted);font-size:.92rem;flex-wrap:wrap}.links a:hover{color:white}
+    .hero{min-height:520px;display:grid;place-items:center;text-align:center;padding:75px 0}
+    .tag{display:inline-block;border:1px solid #a56bff77;background:#a56bff1c;color:#e0ccff;border-radius:999px;padding:7px 13px;font-size:.75rem;letter-spacing:1.5px;font-weight:850}
+    h1{font-size:clamp(3rem,9vw,6.4rem);line-height:.98;letter-spacing:-4px;margin:22px 0 16px;font-weight:950}h1 span{display:block;color:var(--purple);text-shadow:0 0 35px #a56bff55}
+    .lead{max-width:680px;margin:auto;color:var(--muted);font-size:1.08rem}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:12px;font-weight:850;border:1px solid var(--line);transition:.2s}
+    .btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,var(--purple),var(--purple2));border:0;box-shadow:0 10px 35px #793de344}.secondary{background:#ffffff09}
+    .section{padding:55px 0}.eyebrow{color:var(--purple);font-size:.75rem;font-weight:900;letter-spacing:2px}
+    h2{font-size:clamp(1.8rem,5vw,2.7rem);margin:8px 0 12px}.intro{color:var(--muted);max-width:700px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:25px}
+    .card{background:linear-gradient(145deg,#211630,#110c19);border:1px solid var(--line);border-radius:18px;padding:23px;min-height:185px}
+    .icon{font-size:1.7rem}.card h3{margin:12px 0 7px}.card p{margin:0;color:var(--muted);font-size:.94rem}
+    .status{display:inline-block;margin-top:17px;font-size:.72rem;color:#e1ceff;background:#a56bff1b;border:1px solid #a56bff55;padding:5px 9px;border-radius:999px}
+    .download{background:linear-gradient(145deg,#211333,#110b1b);border:1px solid #7046a0;border-radius:24px;padding:30px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:24px;margin-top:25px}
+    .download p{color:var(--muted);margin:8px 0}.platform{display:inline-block;color:#e1ceff;border:1px solid #a56bff55;background:#a56bff18;border-radius:8px;padding:4px 9px;font-size:.75rem;font-weight:800;margin-bottom:8px}
+    .note{font-size:.85rem;color:#aa9bbd;margin-top:14px}
+    .community{background:linear-gradient(110deg,#281440,#120b1d);border:1px solid #59358a;border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .community p{color:var(--muted);margin-bottom:0}.footer{border-top:1px solid #ffffff16;padding:25px 0;color:#9b8eaa;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    @media(max-width:700px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.links{gap:14px;font-size:.82rem}.hero{min-height:460px;padding:60px 0}.grid{grid-template-columns:1fr}.download{grid-template-columns:1fr}.community{align-items:flex-start;flex-direction:column}.section{padding:42px 0}h1{letter-spacing:-2px}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#accueil" aria-label="XILIOS CD accueil">XILIOS<span>CD</span></a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="#projet">Le projet</a><a href="#telechargement">Téléchargement</a><a href="#actus">Actualités</a><a href="#communaute">Discord</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" id="accueil">
+      <div>
+        <span class="tag">PORTAIL OFFICIEL · XILIOS CD</span>
+        <h1>CREATE.<span>BUILD. FIGHT.</span></h1>
+        <p class="lead">Bienvenue dans l'univers XILIOS CD. Découvre le projet, retrouve les dernières informations et rejoins notre communauté.</p>
+        <div class="actions">
+          <a class="btn primary" href="#telechargement">TÉLÉCHARGER LE JEU</a>
+          <a class="btn secondary" href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">REJOINDRE DISCORD</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="telechargement">
+      <div class="eyebrow">REJOINS LE JEU</div>
+      <h2>Téléchargement XILIOS CD</h2>
+      <p class="intro">Retrouve ici le fichier de distribution iPhone partagé par l'équipe XILIOS CD.</p>
+      <div class="download">
+        <div>
+          <span class="platform">iOS · FICHIER IPA</span>
+          <h3>XILIOS C.D. — Version iPhone</h3>
+          <p>Télécharge le fichier IPA depuis notre espace MEGA.</p>
+          <p class="note">Taille annoncée : environ 3,28 Go. Une signature iOS valide et une méthode d'installation compatible peuvent être nécessaires. Le téléchargement seul ne garantit pas que l'application puisse être installée ou lancée.</p>
+        </div>
+        <a class="btn primary" href="https://mega.nz/file/nLhjnZbR#Wl25dblTCd2Y3RBJBGkGZsgJW_-HYXa8xIY427ibVIA" target="_blank" rel="noopener noreferrer">TÉLÉCHARGER IPA ↗</a>
+      </div>
+    </section>
+
+    <section class="section wrap" id="projet">
+      <div class="eyebrow">L'UNIVERS XILIOS</div>
+      <h2>Un projet porté par la communauté.</h2>
+      <p class="intro">XILIOS CD rassemble les joueurs autour d'un projet communautaire inspiré de l'expérience Creative Destruction.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">🎮</div><h3>Le jeu</h3><p>Retrouve les informations et les nouveautés du projet XILIOS CD.</p><span class="status">Projet XILIOS CD</span></article>
+        <article class="card" id="actus"><div class="icon">⚡</div><h3>Actualités</h3><p>Les annonces, mises à jour et événements seront publiés ici.</p><span class="status">Suivre les annonces Discord</span></article>
+        <article class="card"><div class="icon">🛠️</div><h3>Créativité</h3><p>Des idées, des constructions et des fonctionnalités imaginées avec la communauté.</p><span class="status">En préparation</span></article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="communaute">
+      <div class="community">
+        <div><div class="eyebrow">REJOINS-NOUS</div><h2>La communauté XILIOS CD</h2><p>Retrouve les joueurs, partage tes idées et suis les annonces du projet.</p></div>
+        <a class="btn primary" href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">REJOINDRE NOTRE DISCORD ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> XILIOS CD. Tous droits réservés.</span><span>Projet communautaire indépendant.</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
