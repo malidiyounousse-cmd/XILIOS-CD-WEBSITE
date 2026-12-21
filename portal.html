@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07101f">
+<meta name="description" content="Portail officiel XILIOS CD : accès au jeu, communauté et espace joueur.">
+<title>Portail joueur | XILIOS CD</title>
+<style>
+:root{
+  --bg:#07101f;--surface:#0d1a2e;--card:#11223a;--line:#243b59;
+  --blue:#168cff;--blue2:#55b2ff;--gold:#e8bd59;
+  --text:#f4f7fc;--muted:#9aabc2;--green:#57d6a0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#173b68 0,transparent 48%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.topbar{position:sticky;top:0;z-index:5;background:rgba(7,16,31,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-size:21px;font-weight:900;letter-spacing:2px}.brand span{color:var(--gold)}
+.navlinks{display:flex;align-items:center;gap:22px}
+.navlinks a{font-size:13px;font-weight:700;color:var(--muted)}
+.navlinks a:hover{color:var(--blue2)}
+.menu{display:none;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--text);padding:7px 11px;font-size:20px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+.hero{padding:76px 0 52px;text-align:center}
+.kicker{font-size:11px;font-weight:800;letter-spacing:4px;color:var(--gold)}
+h1{font-size:clamp(39px,8vw,68px);line-height:1.05;letter-spacing:-2px;margin:15px 0}
+h1 span{color:var(--blue2)}
+.intro{max-width:620px;margin:0 auto;color:var(--muted);font-size:16px}
+.hero-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:27px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:8px;font-size:13px;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn-main{background:linear-gradient(135deg,#0879e8,#249eff);color:white;box-shadow:0 8px 25px #168cff33}
+.btn-outline{border:1px solid #49617e;color:var(--text);background:#102039}
+.section-head{margin:38px 0 17px}
+.section-head h2{font-size:22px}.section-head p{font-size:13px;color:var(--muted);margin-top:3px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,#122640,#0d1a2e);border:1px solid var(--line);border-radius:14px;padding:23px;min-height:190px;display:flex;flex-direction:column;align-items:flex-start}
+.card:hover{border-color:#347fc0}
+.symbol{width:42px;height:42px;border-radius:11px;display:grid;place-items:center;background:#168cff1c;border:1px solid #168cff55;color:var(--blue2);font-size:20px;margin-bottom:16px}
+.card h3{font-size:17px;margin-bottom:6px}.card p{font-size:13px;color:var(--muted);flex:1}
+.card .small-link{margin-top:17px;color:var(--blue2);font-size:12px;font-weight:800}
+.account{margin-top:16px;border:1px solid #8e7137;background:linear-gradient(120deg,#1d2b3c,#172238);border-radius:14px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.account h2{font-size:19px}.account p{font-size:13px;color:var(--muted);margin-top:5px}
+.status{display:inline-flex;align-items:center;gap:7px;color:var(--gold);font-size:11px;font-weight:800;letter-spacing:1px;margin-bottom:8px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);display:inline-block}
+.notice{margin-top:16px;padding:14px 16px;border-radius:10px;background:#0b1c31;border:1px solid #244467;color:#a9bdd5;font-size:12px}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:25px 20px;text-align:center;color:#8294ad;font-size:12px}
+footer strong{color:var(--gold)}
+@media(max-width:760px){
+ .navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:#0b172a;padding:18px 22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ .navlinks.open{display:flex}.menu{display:block}
+ .grid{grid-template-columns:1fr}.hero{padding-top:58px}
+ .account{align-items:flex-start;flex-direction:column}
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <nav class="nav">
+    <a class="brand" href="index.html">XILIOS<span> CD</span></a>
+    <button class="menu" aria-label="Ouvrir le menu" aria-expanded="false" onclick="const n=document.querySelector('.navlinks');n.classList.toggle('open');this.setAttribute('aria-expanded',n.classList.contains('open'))">☰</button>
+    <div class="navlinks">
+      <a href="index.html">SITE OFFICIEL</a>
+      <a href="#services">SERVICES</a>
+      <a href="#joueur">ESPACE JOUEUR</a>
+      <a href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">DISCORD</a>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">PORTAIL OFFICIEL</div>
+    <h1>BIENVENUE SUR<br><span>TON PORTAIL XILIOS</span></h1>
+    <p class="intro">Retrouve les accès essentiels à XILIOS CD : téléchargement du jeu, communauté et informations du projet, au même endroit.</p>
+    <div class="hero-actions">
+      <a class="btn btn-main" href="#services">EXPLORER LE PORTAIL <span aria-hidden="true">→</span></a>
+      <a class="btn btn-outline" href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">REJOINDRE DISCORD</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-head"><h2>ACCÈS RAPIDES</h2><p>Tous les espaces importants de XILIOS CD.</p></div>
+    <div class="grid">
+      <article class="card">
+        <div class="symbol" aria-hidden="true">⬇</div>
+        <h3>Télécharger le jeu</h3>
+        <p>Accède au fichier de téléchargement XILIOS CD pour iOS.</p>
+        <a class="small-link" href="https://mega.nz/file/nLhjnZbR#Wl25dblTCd2Y3RBJBGkGZsgJW_-HYXa8xIY427ibVIA" target="_blank" rel="noopener noreferrer">OUVRIR LE TÉLÉCHARGEMENT →</a>
+      </article>
+      <article class="card">
+        <div class="symbol" aria-hidden="true">◎</div>
+        <h3>Communauté Discord</h3>
+        <p>Rejoins les joueurs, retrouve les annonces et échange avec la communauté.</p>
+        <a class="small-link" href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">OUVRIR DISCORD →</a>
+      </article>
+      <article class="card">
+        <div class="symbol" aria-hidden="true">✦</div>
+        <h3>Site officiel</h3>
+        <p>Retourne à la page d'accueil pour découvrir l'univers XILIOS CD.</p>
+        <a class="small-link" href="index.html">VISITER LE SITE →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="joueur">
+    <div class="section-head"><h2>ESPACE JOUEUR</h2><p>Un espace dédié aux joueurs XILIOS CD.</p></div>
+    <div class="account">
+      <div>
+        <div class="status"><span class="dot"></span> EN PRÉPARATION</div>
+        <h2>Compte joueur XILIOS</h2>
+        <p>La connexion, les profils et les fonctionnalités personnelles seront disponibles après la mise en place d'un système de comptes sécurisé.</p>
+      </div>
+      <a class="btn btn-outline" href="https://discord.gg/enMMRBrBD" target="_blank" rel="noopener noreferrer">SUIVRE LES INFOS</a>
+    </div>
+    <div class="notice">Information : ce portail est actuellement une page statique. Il ne crée pas de compte, ne collecte aucun mot de passe et ne propose pas encore de connexion réelle.</div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>XILIOS CD</strong> · Portail officiel</p>
+  <p>© 2026 XILIOS CD. Tous droits réservés.</p>
+</footer>
+</body>
+</html>
