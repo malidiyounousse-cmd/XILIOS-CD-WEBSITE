@@ -1,1 +1,0 @@
-let lang='fr';document.getElementById('lang').addEventListener('click',()=>{lang=lang==='fr'?'en':'fr';document.documentElement.lang=lang;document.querySelectorAll('[data-fr][data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.getElementById('lang').textContent=lang==='fr'?'FR / EN':'EN / FR'});document.getElementById('year').textContent=new Date().getFullYear();
